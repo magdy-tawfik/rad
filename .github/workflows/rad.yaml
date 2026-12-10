@@ -23,11 +23,11 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter build apk --release
+      - run: flutter build apk --release --split-per-abi
       - uses: actions/upload-artifact@v4
         with:
           name: rad-apk
-          path: build/app/outputs/apk/release/app-release.apk
+          path: build/app/outputs/apk/release/*.apk
           retention-days: 30
       - name: Publish APK release
         uses: softprops/action-gh-release@v2
@@ -35,7 +35,7 @@ jobs:
           tag_name: apk-${{ github.run_number }}
           name: rad APK ${{ github.run_number }}
           body: APK built from ${{ github.sha }}
-          files: build/app/outputs/apk/release/app-release.apk
+          files: build/app/outputs/apk/release/*.apk
 
   web:
     runs-on: ubuntu-latest
