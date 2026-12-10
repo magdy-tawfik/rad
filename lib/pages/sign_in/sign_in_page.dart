@@ -16,6 +16,13 @@ import 'package:fluffychat/widgets/view_model_builder.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher_string.dart';
 
+const Map<String, String> _arabicServerDescriptions = {
+  'matrix.org': 'خادم مؤسسة ماتريكس، أسهل نقطة بداية للتجربة.',
+  'mozilla.org': 'خادم ماتريكس تستضيفه موزيلا.',
+  'tchncs.de': 'خادم عام، ومالكه يستضيف خدمات حرة أخرى.',
+  'knoten.chat': 'خادم عام يديره متطوعون.',
+};
+
 class SignInPage extends StatelessWidget {
   final bool signUp;
   const SignInPage({required this.signUp, super.key});
@@ -189,7 +196,10 @@ class SignInPage extends StatelessWidget {
                                       ],
                                     ),
                                   Text(
-                                    server.description ?? 'A matrix homeserver',
+                                    _arabicServerDescriptions[server
+                                            .clientDomain] ??
+                                        server.description ??
+                                        'A matrix homeserver',
                                   ),
                                 ],
                               ),
