@@ -55,6 +55,7 @@ abstract class FluffyThemes {
         ? colorScheme.surfaceContainerHighest
         : colorScheme.surfaceContainer;
     return ThemeData(
+      fontFamily: 'Cairo',
       visualDensity: VisualDensity.standard,
       useMaterial3: true,
       brightness: brightness,
