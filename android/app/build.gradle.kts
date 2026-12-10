@@ -76,6 +76,13 @@ android {
         }
     }
 
+    lint {
+        // CI: lintVital crashes on the bundled AGP lint (JavaDocParser NoSuchMethodError)
+        checkReleaseBuilds = false
+        abortOnError = false
+        checkDependencies = false
+    }
+
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName("release")
