@@ -74,8 +74,16 @@ class _IntroPagePresenterState extends State<IntroPagePresenter> {
       final queryParameters = returnUrl.hasFragment
           ? Uri.parse(returnUrl.fragment).queryParameters
           : returnUrl.queryParameters;
-      final code = queryParameters['code'] as String;
-      final state = queryParameters['state'] as String;
+      final code = queryParameters['code'];
+      final state = queryParameters['state'];
+      if (code == null || state == null) {
+        Logs().w('OIDC return without code/state, aborting login');
+        setState(() {
+          isLoading = false;
+          loggingInToHomeserver = null;
+        });
+        return;
+      }
 
       final client = await Matrix.of(context).getLoginClient();
       await client.checkHomeserver(homeserverUrl);

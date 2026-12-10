@@ -24,7 +24,12 @@ Future<void> oidcLoginFlow(
 
   final (redirectUrl, urlScheme) = calcRedirectUrl();
 
-  final clientUri = Uri.parse(AppSettings.website.value);
+  // On web the OIDC client must be registered as a web client whose URIs share
+  // one common base, so use the page origin instead of the project website.
+  final webOrigin = Uri.parse(redirectUrl.origin);
+  final clientUri = kIsWeb
+      ? webOrigin
+      : Uri.parse(AppSettings.website.value);
   final supportWebPlatform =
       kIsWeb &&
       kReleaseMode &&
@@ -44,9 +49,11 @@ Future<void> oidcLoginFlow(
     clientInformation: OidcClientInformation(
       clientName: AppSettings.applicationName.value,
       clientUri: clientUri,
-      logoUri: Uri.parse(AppSettings.logoUrl.value),
-      tosUri: Uri.parse(AppSettings.tos.value),
-      policyUri: Uri.parse(AppSettings.privacyPolicy.value),
+      logoUri: kIsWeb ? webOrigin : Uri.parse(AppSettings.logoUrl.value),
+      tosUri: kIsWeb ? webOrigin : Uri.parse(AppSettings.tos.value),
+      policyUri: kIsWeb
+          ? webOrigin
+          : Uri.parse(AppSettings.privacyPolicy.value),
     ),
   );
 

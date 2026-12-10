@@ -8,7 +8,6 @@ import 'package:fluffychat/pages/bootstrap/view_model/bootstrap_view_model.dart'
 import 'package:fluffychat/pages/bootstrap/widgets/new_passphrase_view.dart';
 import 'package:fluffychat/pages/bootstrap/widgets/restore_bootstrap_view.dart';
 import 'package:fluffychat/pages/bootstrap/widgets/store_recovery_key_view.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
 import 'package:fluffychat/widgets/layouts/login_scaffold.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:fluffychat/widgets/view_model_builder.dart';
@@ -46,24 +45,7 @@ class BootstrapPage extends StatelessWidget {
         return LoginScaffold(
           appBar: AppBar(
             automaticallyImplyLeading: false,
-            leading: viewModel.value.recoveryKey != null
-                ? null
-                : CloseButton(
-                    onPressed: () async {
-                      if (!reset) {
-                        final consent = await showOkCancelAlertDialog(
-                          context: context,
-                          title: L10n.of(context).skipChatBackup,
-                          message: L10n.of(context).skipChatBackupWarning,
-                          okLabel: L10n.of(context).skip,
-                          isDestructive: true,
-                        );
-                        if (consent != OkCancelResult.ok) return;
-                        if (!context.mounted) return;
-                      }
-                      context.go('/rooms');
-                    },
-                  ),
+            leading: null,
             title: Text(title),
             actions: [
               if (viewModel.value.recoveryKey != null)
