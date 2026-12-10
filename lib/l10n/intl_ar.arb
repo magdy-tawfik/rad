@@ -2449,7 +2449,7 @@
     "advancedConfigurations": "التكويناتالمتقدمة",
     "signIn": "تسجيل الدخول",
     "createNewAccount": "إنشاء حساب جديد",
-    "signUpGreeting": "رعد لا مركزي! اختر الخادم الذي تريد إنشاء حسابك عليه ولنبدأ!",
+    "signUpGreeting": "رعد لامركزي! اختر الخادم اللي عايز تعمل حسابك عليه، ونبدأ.",
     "signInGreeting": "هل لديك حساب بالفعل في ماتريكس؟ أهلاً بك مجدداً! اختر خادمك المنزلي وسجّل الدخول.",
     "theProcessWasCanceled": "تم إلغاء العملية.",
     "searchOrEnterHomeserverAddress": "ابحث عن عنوان الخادم المنزلي أو أدخله",
@@ -2480,7 +2480,7 @@
     "possibleByYou": "لم يكن هذا الإصدار ليتحقق لولا دعمكم. سيظل رعد مجانيًا ومفتوح المصدر، ويعتمد كليًا على جهود المجتمع.",
     "showThumbnailsInTimeline": "عرض الصور المصغرة للصور ومقاطع الفيديو",
     "appSubtitle": "اتصال مشفّر من طرف لطرف",
-    "appDescription": "التواصل بشكل مشفر عبر شبكة ماتريكس اللامركزية بطريقة سهلة ومتاحة للجميع.",
+    "appDescription": "تواصل مشفّر عبر شبكة ماتريكس اللامركزية، بسهولة ومتاح للجميع.",
     "interactiveVerification": "التحقق التفاعلي",
     "interactiveVerificationDescription": "إذا كنتم بجانب بعضكم البعض أو تتواصلون عبر قناة آمنة، فيمكنكم التحقق من جميع الأجهزة في وقت واحد عن طريق مقارنة رقم الأمان أو الرموز التعبيرية.",
     "countUnverifiedDevices": "{count}الأجهزة غير الموثقة في المحادثة.",
@@ -2522,7 +2522,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "restoreCryptoIdentity": "استعادة هوية العملة المشفرة",
+    "restoreCryptoIdentity": "استعادة هوية التشفير",
     "@restoreCryptoIdentity": {
         "type": "String",
         "placeholders": {}
@@ -2604,12 +2604,12 @@
     },
     "youAreReadyToStart": "أنت جاهز للبدء!",
     "makeModerator": "تعيين مشرف",
-    "resetCryptoIdentity": "إعادة تعيين هوية العملات المشفرة",
+    "resetCryptoIdentity": "إعادة تعيين هوية التشفير",
     "@resetCryptoIdentity": {
         "type": "String",
         "placeholders": {}
     },
-    "setUpCryptoIdentity": "إعداد هوية العملات المشفرة",
+    "setUpCryptoIdentity": "إعداد هوية التشفير",
     "@setUpCryptoIdentity": {
         "type": "String",
         "placeholders": {}
