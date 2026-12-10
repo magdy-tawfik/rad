@@ -65,14 +65,6 @@ class NewPassphraseView extends StatelessWidget {
               : Text(L10n.of(context).continueText),
         ),
         const SizedBox(height: 16),
-        TextButton(
-          onPressed: viewModel.value.isLoading
-              ? null
-              : () => viewModel.setOrSkipPassphrase(null, context),
-          style: TextButton.styleFrom(foregroundColor: theme.colorScheme.error),
-          child: Text(L10n.of(context).skip),
-        ),
-        const SizedBox(height: 16),
         _PassphraseCheckListTile(
           checked: viewModel.value.newPassphraseEqualsRepeatPassphrase,
           label: L10n.of(context).passphrasesMatch,
