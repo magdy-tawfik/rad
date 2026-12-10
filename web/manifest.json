@@ -1,11 +1,11 @@
 {
-    "name": "لمة",
-    "short_name": "لمة",
+    "name": "رعد",
+    "short_name": "رعد",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FFFFFF",
-    "theme_color": "#0F766E",
-    "description": "دردشة خاصة بين الأهل والصحاب",
+    "theme_color": "#C9A227",
+    "description": "رعد — دردشة مشفّرة من طرف لطرف",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 name: fluffychat
-description: لمة - دردشة خاصة بين الأهل والصحاب.
+description: رعد - دردشة مشفّرة من طرف لطرف.
 publish_to: none
 # On version bump please also increase the build number (for F-Droid)
 version: 1.0.0+1

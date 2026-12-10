@@ -75,6 +75,7 @@ class NewGroupController extends State<NewGroup> {
     final client = Matrix.of(context).client;
 
     final roomId = await client.createGroupChat(
+      enableEncryption: !publicGroup,
       visibility: groupCanBeFound
           ? sdk.Visibility.public
           : sdk.Visibility.private,

@@ -1,4 +1,4 @@
-name: Lamma Build
+name: Rad Build
 
 on:
   workflow_dispatch:
@@ -26,7 +26,7 @@ jobs:
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
-          name: lamma-apk
+          name: rad-apk
           path: build/app/outputs/apk/release/app-release.apk
           retention-days: 30
 
@@ -45,6 +45,6 @@ jobs:
       - run: flutter build web --release --dart-define=FLUTTER_WEB_CANVASKIT_URL=canvaskit/ --base-href "/"
       - uses: actions/upload-artifact@v4
         with:
-          name: lamma-web
+          name: rad-web
           path: build/web
           retention-days: 30

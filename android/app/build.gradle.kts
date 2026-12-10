@@ -66,7 +66,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.garnet.lamma"
+        applicationId = "com.rad.chat"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
