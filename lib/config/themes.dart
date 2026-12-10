@@ -127,7 +127,11 @@ abstract class FluffyThemes {
           foregroundColor: colorScheme.onSecondaryContainer,
           elevation: 0,
           padding: const EdgeInsets.all(16),
-          textStyle: const TextStyle(fontSize: 16),
+          textStyle: const TextStyle(
+            fontSize: 16,
+            fontFamily: 'Cairo',
+            fontWeight: FontWeight.w600,
+          ),
         ),
       ),
     );
