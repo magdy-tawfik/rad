@@ -91,7 +91,7 @@ class FluffyChatApp extends StatelessWidget {
         title: AppSettings.applicationName.value,
         themeMode: themeMode,
         debugShowCheckedModeBanner: false,
-        locale: locale,
+        locale: locale ?? const Locale('ar'),
         theme: FluffyThemes.buildTheme(context, Brightness.light, primaryColor),
         darkTheme: FluffyThemes.buildTheme(
           context,
