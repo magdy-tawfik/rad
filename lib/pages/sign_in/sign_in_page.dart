@@ -196,8 +196,8 @@ class SignInPage extends StatelessWidget {
                                       ],
                                     ),
                                   Text(
-                                    _arabicServerDescriptions[server
-                                            .clientDomain] ??
+                                    _arabicServerDescriptions[server.name ??
+                                            server.clientDomain] ??
                                         server.description ??
                                         'A matrix homeserver',
                                   ),
