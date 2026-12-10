@@ -49,9 +49,15 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y yq
       - uses: dtolnay/rust-toolchain@stable
       - run: chmod +x scripts/prepare-web.sh && ./scripts/prepare-web.sh
-      - run: flutter build web --release --dart-define=FLUTTER_WEB_CANVASKIT_URL=canvaskit/ --base-href "/"
+      - run: flutter build web --release --dart-define=FLUTTER_WEB_CANVASKIT_URL=canvaskit/ --base-href "/rad/"
       - uses: actions/upload-artifact@v4
         with:
           name: rad-web
           path: build/web
           retention-days: 30
+      - name: Deploy web to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build/web
+          publish_branch: gh-pages
