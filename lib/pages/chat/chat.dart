@@ -785,7 +785,18 @@ class ChatController extends State<ChatPageWithRoom>
     Matrix.of(context).setActiveClient(c);
   });
 
+  bool _blockIfUnencrypted() {
+    if (room.encrypted) return false;
+    if (mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(L10n.of(context).sendBlockedNotEncrypted)),
+      );
+    }
+    return true;
+  }
+
   Future<void> send() async {
+    if (_blockIfUnencrypted()) return;
     final proceed = await showTrustUserInRoomDialog(context, room);
     if (!mounted || !proceed) return;
     if (sendController.text.trim().isEmpty) return;
@@ -838,6 +849,7 @@ class ChatController extends State<ChatPageWithRoom>
   }
 
   Future<void> sendFileAction({FileType type = FileType.any}) async {
+    if (_blockIfUnencrypted()) return;
     final files = await selectFiles(context, allowMultiple: true, type: type);
     if (files.isEmpty) return;
     if (!mounted) return;

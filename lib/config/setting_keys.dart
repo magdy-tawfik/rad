@@ -59,7 +59,7 @@ enum AppSettings<T> {
   emojiSuggestionLocale<String>('emoji_suggestion_locale', ''),
   enableSoftLogout<bool>('chat.fluffy.enable_soft_logout', true),
   enableMatrixNativeOIDC<bool>('chat.fluffy.enable_matrix_native_oidc', true),
-  presetHomeserver<String>('chat.fluffy.preset_homeserver', 'matrix.org'),
+  presetHomeserver<String>('chat.fluffy.preset_homeserver', ''),
   welcomeText<String>('chat.fluffy.welcome_text', 'دردشة مشفّرة من طرف لطرف. رسايلك متأمنة ومحدش يقراها غيرك.'),
   website<String>('chat.fluffy.website_url', 'https://github.com/magdy-tawfik/rad'),
   logoUrl<String>(
