@@ -223,7 +223,7 @@ geS(){return"\u064a\u062d\u0645\u0651\u0644\u2026 \u064a\u0631\u062c\u0649 \u062
 gfm(){return"\u062d\u0645\u0651\u0650\u0644 \u0627\u0644\u0645\u0632\u064a\u062f\u2026"},
 gkq(){return"\u062e\u062f\u0645\u0627\u062a \u0627\u0644\u0645\u0648\u0642\u0639 \u0645\u0639\u0637\u0644\u0629. \u0645\u0643\u0646\u0647\u0627 \u0644\u062a\u062a\u0645\u0643\u0646 \u0645\u0646 \u0645\u0634\u0627\u0631\u0643\u0629 \u0645\u0648\u0642\u0639\u0643."},
 gkr(){return"\u062a\u0645 \u0631\u0641\u0636 \u0625\u0630\u0646 \u0627\u0644\u0645\u0648\u0642\u0639. \u0627\u0644\u0631\u062c\u0627\u0621 \u0645\u0646\u062d \u0627\u0644\u0625\u0630\u0646 \u0644\u0644\u0642\u062f\u0631\u0629 \u0639\u0644\u0649 \u0645\u0634\u0627\u0631\u0643\u0629 \u0645\u0648\u0642\u0639\u0643."},
-gf4(){return"\u0644\u0650\u062c"},
+gf4(){return"\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644"},
 fn(d){return"\u0644\u0650\u062c \u0644 "+d},
 ghx(){return"\u0627\u062e\u0631\u062c"},
 gf5(){return"\u0627\u0630\u0643\u0631"},
@@ -750,4 +750,4 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Mq,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"Mq":{"aW":[]}}'))};
-(a=>{a["gu+vH5T7G1oh101KiiERV3cvn1A="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["vQ+6d+Mu3h0MhX2qIPtlzlPSKRI="]=a.current})($__dart_deferred_initializers__);
